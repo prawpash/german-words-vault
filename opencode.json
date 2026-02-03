@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "anthropic": {
+      "options": {
+        "baseURL": "https://agentrouter.org/"
+      },
+      "models": {
+        "glm-4.6": {
+          "name": "GLM-4.6"
+        },
+        "glm-4.5": {
+          "name": "GLM-4.5"
+        },
+        "deepseek-r1-0528": {
+          "name": "Deepseek-R1-0528"
+        },
+        "deepseek-v3.1": {
+          "name": "Deepseek-V3.1"
+        },
+        "deepseek-v3.2": {
+          "name": "Deepseek-V3.2"
+        }
+      }
+    }
+  }
+}
